@@ -1,0 +1,105 @@
+# Functional Source License, Version 1.1, MEDEGNAN variant (FSL-MEDEGNAN-1.1-Apache-2.0)
+
+Dérivée de la Functional Source License publiée par Sentry (https://fsl.software/) en août 2023,
+adaptée par MEDEGNAN CONSULTING (Cotonou, Bénin) pour la jurisprudence commune G290
+distribuée dans le dossier `jurisprudence/active/` de ce dépôt.
+
+## Abbreviation
+
+FSL-MEDEGNAN-1.1-Apache-2.0
+
+## Notice
+
+Copyright © MEDEGNAN CONSULTING SARL
+
+## Terms and Conditions
+
+### Licensor ("We")
+
+The party offering the Software under these Terms and Conditions: MEDEGNAN CONSULTING SARL,
+Comé, Département du Mono, Bénin (RCCM RB/ABC/26 B 12759, IFU 3202613411262).
+
+### The Software
+
+The "Software" is each version of the artifacts published in the `jurisprudence/active/`
+directory of this repository, including every methodological rule (règle SOCLE),
+format, template, metadata file and accompanying documentation, between the moment
+it is first committed to that directory and the moment it moves to
+`jurisprudence/apache/` under the Future License (see § Change Date below).
+
+### License Grant
+
+Subject to your compliance with this License Grant and the Patents, Redistribution
+and Trademark clauses below, We hereby grant you the right to use, copy, modify,
+create derivative works, publicly perform, publicly display and redistribute the
+Software for any Permitted Purpose identified below.
+
+### Permitted Purpose
+
+A Permitted Purpose is any purpose other than a Competing Use. A Competing Use means
+making the Software available to third parties in a manner that provides, or is
+designed to provide, substantially the same functionality as a product or service
+we offer, including but not limited to a multi-tenant SaaS platform for professional
+consulting services.
+
+Permitted Purposes specifically include but are not limited to:
+
+1. Use by individuals, non-profit organizations and educational institutions for
+   teaching, research or internal operations.
+2. Use by a professional firm (consulting, audit, accounting, legal, pharmacy,
+   healthcare, engineering, etc.) in the course of serving that firm's own clients,
+   including commercial use, provided the rules are not repackaged or redistributed
+   as a competing multi-tenant platform.
+3. Use by Subscribers to a MEDEGNAN plateforme (including MPOS Souscripteurs SX) in
+   any form their subscription agreement allows.
+4. Contribution back to this repository through issues or pull requests.
+
+### Change Date
+
+The Change Date is 24 months after the file's first commit timestamp in the
+`jurisprudence/active/` directory, as recorded by git.
+
+### Future License
+
+The Future License is Apache License, Version 2.0, the same license as the rest of
+this repository. On the Change Date, each file automatically becomes available under
+the Future License, and Permitted Purpose limitations cease to apply to that file.
+The automated mechanism moves the file from `jurisprudence/active/` to
+`jurisprudence/apache/` on or shortly after the Change Date.
+
+### Patents
+
+To the extent your use for a Permitted Purpose would necessarily infringe Our
+patents, the License Grant above includes a license for such patents under the same
+Permitted Purpose, waived for Competing Use.
+
+### Redistribution
+
+The Terms and Conditions of this license must be included with any Redistribution
+of the Software in Source or Object form, whether unmodified or modified. You may
+not make the License Grant above subject to any additional terms or conditions.
+
+### Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS" AND WITHOUT WARRANTIES OF ANY KIND INCLUDING BUT
+NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+NON-INFRINGEMENT, OR THAT THE SOFTWARE IS FREE OF DEFECTS. IN NO EVENT SHALL WE BE
+LIABLE FOR ANY DAMAGES OF ANY KIND ARISING FROM YOUR USE OF THE SOFTWARE, EVEN IF
+ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+### Trademarks
+
+Except for displaying the License Details and identifying us as the origin of the
+Software, you have no right under this License to use our trademarks, trade names,
+service marks or product names. The names "MEDEGNAN", "MEDEGNAN CONSULTING",
+"MEDEGNAN CORE", "MPOS" and the IMPACTEUR brand are trademarks of MEDEGNAN CONSULTING SARL.
+
+### Severability
+
+If any provision of this License is held to be unenforceable, the remaining provisions
+remain in full force.
+
+---
+
+For any question about this license, write to legal@medegnan.com or open an issue
+at https://github.com/medegnan/core/issues with the label `licensing`.

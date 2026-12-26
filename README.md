@@ -10,7 +10,12 @@ Parce que la méthode doit précéder l'outil. En Afrique francophone, le consei
 
 ## Qui peut utiliser CORE ?
 
-Tout le monde, gratuitement, sans conditions commerciales. La licence Apache 2.0 vous autorise à copier, modifier, distribuer, utiliser commercialement — à condition de conserver la mention de paternité.
+CORE réunit deux corpus distincts :
+
+- **La doctrine** (12 fonctions, typologies, formats de livrables) est sous **Apache 2.0** — tout le monde peut la copier, modifier, distribuer, utiliser commercialement, à condition de conserver la mention de paternité.
+- **La jurisprudence G290** (dossier [`jurisprudence/`](./jurisprudence/)), c'est-à-dire les règles SOCLE qui émergent des missions conduites sur la plateforme MPOS, est publiée sous **FSL-MEDEGNAN** (variante de la Functional Source License de Sentry) pour une durée de **24 mois**, puis bascule automatiquement en Apache 2.0. Pendant ces 24 mois, chaque règle est utilisable pour toute finalité, sauf pour construire un produit directement concurrent de MPOS.
+
+Voir [GOVERNANCE.md](./GOVERNANCE.md) pour qui décide de quoi.
 
 ## Comment est-ce lié à MPOS ?
 
@@ -37,9 +42,11 @@ Chaque fonction est documentée dans [`12-fonctions/`](./12-fonctions/).
 
 ## Structure du repo
 
-- [`12-fonctions/`](./12-fonctions/) — un fichier par fonction, référentiel complet.
-- [`typologies/`](./typologies/) — typologies partagées (missions, fuites, livrables).
-- [`formats-livrables/`](./formats-livrables/) — gabarits de livrables professionnels.
+- [`12-fonctions/`](./12-fonctions/) — un fichier par fonction, référentiel complet (Apache 2.0).
+- [`typologies/`](./typologies/) — typologies partagées : missions, fuites, livrables (Apache 2.0).
+- [`formats-livrables/`](./formats-livrables/) — gabarits de livrables professionnels (Apache 2.0).
+- [`jurisprudence/`](./jurisprudence/) — règles SOCLE issues du moteur G290, modèle DOSP 24 mois rolling (FSL-MEDEGNAN puis Apache 2.0).
+- [`GOVERNANCE.md`](./GOVERNANCE.md) — qui décide quoi, triple test d'anonymisation, quorum à deux signatures, sas 14 jours, badges DOCTRINE.
 
 ## Édité par
 
@@ -49,6 +56,7 @@ Chaque fonction est documentée dans [`12-fonctions/`](./12-fonctions/).
 
 Voir [CONTRIBUTING.md](./CONTRIBUTING.md). Toute suggestion d'amélioration ou de correction est bienvenue par issue ou pull request.
 
-## Licence
+## Licences
 
-Apache 2.0. Voir [LICENSE](./LICENSE).
+- **Apache 2.0** pour l'ensemble du dépôt sauf `jurisprudence/active/` — voir [LICENSE](./LICENSE).
+- **FSL-MEDEGNAN** pour `jurisprudence/active/`, avec bascule automatique en Apache 2.0 après 24 mois (dossier `jurisprudence/apache/`) — voir [LICENSE-FSL-MEDEGNAN](./LICENSE-FSL-MEDEGNAN).
